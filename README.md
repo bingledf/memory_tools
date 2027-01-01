@@ -1,6 +1,6 @@
 # memory_tools
 
-## `mem_recon.sh`
+## `adb_mem_recon.sh`
 
 An ADB-based volatile memory reconnaissance and acquisition helper for Android devices.
 
@@ -11,7 +11,7 @@ An ADB-based volatile memory reconnaissance and acquisition helper for Android d
 
 ### Usage
 ```bash
-./mem_recon.sh [-s <serial>] [-o <dir>] [-r] [-p <pid>]
+./adb_mem_recon.sh [-s <serial>] [-o <dir>] [-r] [-p <pid>]
 ```
 
 ### Target Compatibility
