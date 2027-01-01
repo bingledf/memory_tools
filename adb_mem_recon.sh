@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# mem_recon.sh - Volatile memory & acquisition readiness script over ADB
+# adb_mem_recon.sh - Volatile memory & acquisition readiness script over ADB
 # Collects kernel/memory acquisition metadata, captures volatile OS state,
 # and optionally dumps System RAM (/dev/mem) or a specific process (/proc/<pid>/mem).
 
